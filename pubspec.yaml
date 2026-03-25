@@ -1,4 +1,4 @@
-name: flutter_produtos_2026
+name: atividade_flutter
 description: "A new Flutter project."
 publish_to: 'none'
 version: 0.1.0+1
@@ -17,5 +17,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  assets:
-   - assets/

@@ -1,3 +1,3 @@
-# flutter_produtos_2026
+# atividade_flutter
 
 A new Flutter project.
